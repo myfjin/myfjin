@@ -22,7 +22,7 @@ click from proof.
 
 **underneath:** [aura-pattern-library](https://github.com/myfjin/aura-pattern-library) — signed, self-testing reference files in six languages.
 
-Free, local, no accounts · Apache-2.0 & MIT · built with Claude (Anthropic).
+Free, local, no accounts · Apache-2.0 & MIT.
 
 *Discipline: every claim machine-checkable · no number without its sample size.*
 
